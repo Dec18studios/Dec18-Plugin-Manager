@@ -12,19 +12,19 @@
     "OFX"
   ],
   "infoUrl": "https://dec18studios.com/photochemist",
-  "version": "3.2.3",
-  "releaseDate": "2026-11-05T01:54:24Z",
-  "releaseNotesUrl": "https://github.com/Dec18studios/PhotoChemist-OFX/releases/tag/v3.2.3",
-  "demoVersion": "3.2.3",
-  "releaseHighlights": "- Faster preset changes, especially on AMD / OpenCL systems, where switching presets could be slow and spike the CPU\n- Fixed: several Full presets (Kodak Portrait, Kodak Press 160, Kodak Cine Tungsten + 85 and a few others) showed \"(Custom)\" right after loading\n- Editing a curve in the Film Stock Editor now marks the matching sensitivity or dye menu as \"(Custom)\", not just the Full preset\n- Picking a negative or print sensitivity stock now clears any Film Stock Editor edit on that curve, the same way picking a dye stock already did\n- Fixed: going from a preset with an FSE Shift (like Kodak Cine 2.0) back to one without kept the old magenta look until something else changed",
+  "version": "3.3.0",
+  "releaseDate": "2026-11-30T15:53:34Z",
+  "releaseNotesUrl": "https://github.com/Dec18studios/PhotoChemist-OFX/releases/tag/v3.3.0",
+  "demoVersion": "3.3.0",
+  "releaseHighlights": "- New Genes-ish 250D and Genes-ish 2383 stocks, plus a Genes-ish Full preset. Take the name with a grain of salt: it's a worked example of how far the stock controls can go when you build a look from scratch, not a claim to be any real film.\n- False Colour IR workflow: a False Colour IR negative, a Deep Yellow lens filter and a False Colour IR Routed Full preset that puts it all together.\n- IR Source now has Estimate Foliage and Estimate Clean modes, an IR Estimate From choice (scene or rescaled) and an IR Gain control.\n- FSE Spectral Recall and Spectral Recall (Mixed Light) activation modes.\n- Full Spectral Print (experimental) in Alternate Models: the print reads the full spectrum of the negative instead of three channels.\n- New Open Diagnostics button: live render timings, which effects are running, cache status and scopes for every PhotoChemist node.\n- Presets now save FSE curves at full resolution, so a preset reloads exactly the curve you saved.",
   "platforms": [
     {
       "platform": "macos",
       "arch": "universal",
-      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-macOS.zip",
-      "sha256": "371e3b5b7ffde6ffb87c7a5ddd15c7e16a82df23767a1ea202cc2bc478fee262",
-      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.2.3/PhotoChemistDemo_macOS_universal_portable.zip",
-      "demoSha256": "f1ccab013ebf4316e72a87e6b8cfa4c79b130d41608edf878adf02bc18ff94d6",
+      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.3.0/PhotoChemist3Beta-macOS.zip",
+      "sha256": "97d5ad53cec23b7bfee540746210390ec44046a7838c1cca01609a3e7e7b500e",
+      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.3.0/PhotoChemistDemo_macOS_universal_portable.zip",
+      "demoSha256": "71d511741d9afb997bfb928d157ac5ebba306dad714abbfbe2c8abc8c2f95970",
       "packageType": "zip",
       "bundleName": "PhotoChemist3Beta.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
@@ -45,10 +45,10 @@
     {
       "platform": "windows",
       "arch": "x86_64",
-      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-windows-cuda.zip",
-      "sha256": "4231a93634ccba6f343028d0a85d6ccf5bc49ccc2af0a9e3642bcf6d75b3d4a9",
-      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.2.3/PhotoChemistDemo_windows_cuda_portable.zip",
-      "demoSha256": "f6b760d00c9eaf5294c12fabfdd081a496b47b7d78c37754b561df0dfd37c6da",
+      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.3.0/PhotoChemist3Beta-windows-cuda.zip",
+      "sha256": "e4dd5a18228583b3fa6e5d0684106548514334c96c44a767b1170e810b01c791",
+      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.3.0/PhotoChemistDemo_windows_cuda_portable.zip",
+      "demoSha256": "f2d2bfd6dc8debb510a977b7f2caa6574668193aaca6c9162e96044153f11945",
       "packageType": "zip",
       "bundleName": "PhotoChemist3Beta.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
@@ -69,10 +69,10 @@
     {
       "platform": "linux",
       "arch": "x86_64",
-      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-linux-cuda.zip",
-      "sha256": "5a0f5c4e2943ee83c9d3c8a42e61193d6a3619bfcc874c3e85936f809c784d3c",
-      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.2.3/PhotoChemistDemo_linux_cuda_portable.zip",
-      "demoSha256": "63640c81fe829ef272ab1bf9a4a6ddc296765d6e29eca1856a9ab92b0878857b",
+      "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.3.0/PhotoChemist3Beta-linux-cuda.zip",
+      "sha256": "41c3220535a3e7d11a864002ff30318997f597f90e95ea9302114bafa0320f5e",
+      "demoDownloadUrl": "https://github.com/Dec18studios/PhotoChemist-Demo/releases/download/v3.3.0/PhotoChemistDemo_linux_cuda_portable.zip",
+      "demoSha256": "c70f577abe0372b1e2e12ac60ab2e5c11152189d5772830b94615b78fc34c8f8",
       "packageType": "zip",
       "bundleName": "PhotoChemist3Beta.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
@@ -92,6 +92,80 @@
     }
   ],
   "availableVersions": [
+    {
+      "version": "3.2.3",
+      "releaseDate": "2026-11-05T01:54:24Z",
+      "releaseNotesUrl": "https://github.com/Dec18studios/PhotoChemist-OFX/releases/tag/v3.2.3",
+      "releaseHighlights": "- Faster preset changes, especially on AMD / OpenCL systems, where switching presets could be slow and spike the CPU\n- Fixed: several Full presets (Kodak Portrait, Kodak Press 160, Kodak Cine Tungsten + 85 and a few others) showed \"(Custom)\" right after loading\n- Editing a curve in the Film Stock Editor now marks the matching sensitivity or dye menu as \"(Custom)\", not just the Full preset\n- Picking a negative or print sensitivity stock now clears any Film Stock Editor edit on that curve, the same way picking a dye stock already did\n- Fixed: going from a preset with an FSE Shift (like Kodak Cine 2.0) back to one without kept the old magenta look until something else changed",
+      "platforms": [
+        {
+          "platform": "macos",
+          "arch": "universal",
+          "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-macOS.zip",
+          "sha256": "371e3b5b7ffde6ffb87c7a5ddd15c7e16a82df23767a1ea202cc2bc478fee262",
+          "packageType": "zip",
+          "bundleName": "PhotoChemist3Beta.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
+          "installPath": "/Library/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-windows-cuda.zip",
+          "sha256": "4231a93634ccba6f343028d0a85d6ccf5bc49ccc2af0a9e3642bcf6d75b3d4a9",
+          "packageType": "zip",
+          "bundleName": "PhotoChemist3Beta.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
+          "installPath": "C:\\Program Files\\Common Files\\OFX\\Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "downloadUrl": "https://dec18-download-proxy.dec18studios.workers.dev/v1/Dec18studios/PhotoChemist-OFX/releases/download/v3.2.3/PhotoChemist3Beta-linux-cuda.zip",
+          "sha256": "5a0f5c4e2943ee83c9d3c8a42e61193d6a3619bfcc874c3e85936f809c784d3c",
+          "packageType": "zip",
+          "bundleName": "PhotoChemist3Beta.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.PhotoChemist3Beta",
+          "installPath": "/usr/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        }
+      ]
+    },
     {
       "version": "3.2.1",
       "releaseDate": "2026-11-04T21:23:51Z",

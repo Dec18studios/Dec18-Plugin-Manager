@@ -14,16 +14,16 @@
     "GPU"
   ],
   "infoUrl": null,
-  "version": "1.3.0",
-  "releaseDate": "2026-11-21T01:31:10Z",
-  "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.3.0",
-  "releaseHighlights": "- New Negative Afterimage illusion. Stare at the red dot on a colour inverted picture, then rest your mouse on Switch To Black And White and click when you are ready. Your eyes paint the colour back into the black and white image. The longer you stare, the stronger it gets.\n- Works as a generated scene or as a passthru on your own clip, with Hue Flip or Full Negative inversion, a Stare Saturation push, dot size, colour and ring controls, and a Show Original compare.\n- New OpenCL render path on Windows and Linux, so AMD and Intel GPUs render on the GPU instead of falling back.\n- The Global group now starts closed to keep the panel tidy.",
+  "version": "1.4.0",
+  "releaseDate": "2026-12-08T00:16:23Z",
+  "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.4.0",
+  "releaseHighlights": "- New Lights Behind Glass test chart for checking looks and display transforms on a waveform. Coloured balls sit behind simulated glass, and every ball gets its own waveform column so nothing stacks.\n- Up to four rows, each with its own pane (Clear, Milky Glass, Diffusion Glow, Smoked Glass or Fog), pane strength and tint, backdrop level, ball exposure, and a disc or glowing light style.\n- Pick 1 to 8 balls per row from RGB, CMY, evenly spaced hues or your own colours, defined in Rec.709, P3 D65, Rec.2020 or DaVinci Wide Gamut, so you can throw out of gamut colours at your pipeline on purpose.\n- Output as scene linear, encoded, or DaVinci Wide Gamut / Intermediate.",
   "platforms": [
     {
       "platform": "macos",
       "arch": "universal",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_macOS_universal.zip",
-      "sha256": "8cd5feef6a599edcb69a351de0469abf8b4f4f87d504de6c02abb7177c9ae2e7",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_macOS_universal.zip",
+      "sha256": "a5c32c7fd9e0a7b1b4950a26ed6f399fa713520d893773bf6fc2b82f936215ce",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -44,8 +44,8 @@
     {
       "platform": "windows",
       "arch": "x86_64",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_windows_cuda.zip",
-      "sha256": "75c5eb19799db55b11a1cf76506bdd53bb6c85823b2eeed455067e064a1f6484",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_windows_cuda.zip",
+      "sha256": "d8156107093366ae2c15b8a0dbe3e1ee77746c9e238c8e28abf429f6abf9cc7b",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -66,8 +66,8 @@
     {
       "platform": "linux",
       "arch": "x86_64",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_linux_cuda.zip",
-      "sha256": "e0d16f33f294ef560cabe05b776eeb0f7cdf4d054bdad3e5fe8a75816627118d",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_linux_cuda.zip",
+      "sha256": "5aa1abe6dcd5a7f8435faefc995ceef45c1dc1456713fcfe8908df35e8e4c417",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -87,6 +87,80 @@
     }
   ],
   "availableVersions": [
+    {
+      "version": "1.3.0",
+      "releaseDate": "2026-11-21T01:31:10Z",
+      "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.3.0",
+      "releaseHighlights": "- New Negative Afterimage illusion. Stare at the red dot on a colour inverted picture, then rest your mouse on Switch To Black And White and click when you are ready. Your eyes paint the colour back into the black and white image. The longer you stare, the stronger it gets.\n- Works as a generated scene or as a passthru on your own clip, with Hue Flip or Full Negative inversion, a Stare Saturation push, dot size, colour and ring controls, and a Show Original compare.\n- New OpenCL render path on Windows and Linux, so AMD and Intel GPUs render on the GPU instead of falling back.\n- The Global group now starts closed to keep the panel tidy.",
+      "platforms": [
+        {
+          "platform": "macos",
+          "arch": "universal",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_macOS_universal.zip",
+          "sha256": "8cd5feef6a599edcb69a351de0469abf8b4f4f87d504de6c02abb7177c9ae2e7",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "/Library/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_windows_cuda.zip",
+          "sha256": "75c5eb19799db55b11a1cf76506bdd53bb6c85823b2eeed455067e064a1f6484",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "C:\\Program Files\\Common Files\\OFX\\Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.3.0/ColorTheory_linux_cuda.zip",
+          "sha256": "e0d16f33f294ef560cabe05b776eeb0f7cdf4d054bdad3e5fe8a75816627118d",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "/usr/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.2.0",
       "releaseDate": "2026-10-20T15:49:24Z",

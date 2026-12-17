@@ -14,16 +14,16 @@
     "GPU"
   ],
   "infoUrl": null,
-  "version": "1.4.0",
-  "releaseDate": "2026-12-08T00:16:23Z",
-  "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.4.0",
-  "releaseHighlights": "- New Lights Behind Glass test chart for checking looks and display transforms on a waveform. Coloured balls sit behind simulated glass, and every ball gets its own waveform column so nothing stacks.\n- Up to four rows, each with its own pane (Clear, Milky Glass, Diffusion Glow, Smoked Glass or Fog), pane strength and tint, backdrop level, ball exposure, and a disc or glowing light style.\n- Pick 1 to 8 balls per row from RGB, CMY, evenly spaced hues or your own colours, defined in Rec.709, P3 D65, Rec.2020 or DaVinci Wide Gamut, so you can throw out of gamut colours at your pipeline on purpose.\n- Output as scene linear, encoded, or DaVinci Wide Gamut / Intermediate.",
+  "version": "1.5.0",
+  "releaseDate": "2026-12-17T23:32:18Z",
+  "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.5.0",
+  "releaseHighlights": "- New Colour Depth Rings illusion. A red ring of dots inside a blue one on black. The frame is flat, but with both eyes open most people see the rings sit at different depths. Close one eye and it mostly goes away.\n- Primaries To Skin slides both rings from red and blue through orange and teal to a real skin tone on a cool background, so you can see how much of that depth survives in an actual grade.\n- Match Brightness pulls both rings to the same luminance, so the depth is not just one ring being brighter. Plus Swap Colours, Saturation, Solid Rings, your own two colours, and controls for dot size, spacing, scatter, ring sizes and background level.",
   "platforms": [
     {
       "platform": "macos",
       "arch": "universal",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_macOS_universal.zip",
-      "sha256": "a5c32c7fd9e0a7b1b4950a26ed6f399fa713520d893773bf6fc2b82f936215ce",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.5.0/ColorTheory_macOS_universal.zip",
+      "sha256": "b96bd06cdab2032e6704bdcad589e8909eedd5af3bfc72d5a0ce441c62878d1b",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -44,8 +44,8 @@
     {
       "platform": "windows",
       "arch": "x86_64",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_windows_cuda.zip",
-      "sha256": "d8156107093366ae2c15b8a0dbe3e1ee77746c9e238c8e28abf429f6abf9cc7b",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.5.0/ColorTheory_windows_cuda.zip",
+      "sha256": "58f8d5148a4468666eae17c61d371ca939493e30cfb5e79747fb3bdd782f2694",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -66,8 +66,8 @@
     {
       "platform": "linux",
       "arch": "x86_64",
-      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_linux_cuda.zip",
-      "sha256": "5aa1abe6dcd5a7f8435faefc995ceef45c1dc1456713fcfe8908df35e8e4c417",
+      "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.5.0/ColorTheory_linux_cuda.zip",
+      "sha256": "c55c39b672d7de10710c2a10733d32d2a3b737ce718ceb351c93388131d0fe47",
       "packageType": "zip",
       "bundleName": "ColorTheory.ofx.bundle",
       "bundleIdentifier": "com.dec18studios.ColorTheory",
@@ -87,6 +87,80 @@
     }
   ],
   "availableVersions": [
+    {
+      "version": "1.4.0",
+      "releaseDate": "2026-12-08T00:16:23Z",
+      "releaseNotesUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/tag/v1.4.0",
+      "releaseHighlights": "- New Lights Behind Glass test chart for checking looks and display transforms on a waveform. Coloured balls sit behind simulated glass, and every ball gets its own waveform column so nothing stacks.\n- Up to four rows, each with its own pane (Clear, Milky Glass, Diffusion Glow, Smoked Glass or Fog), pane strength and tint, backdrop level, ball exposure, and a disc or glowing light style.\n- Pick 1 to 8 balls per row from RGB, CMY, evenly spaced hues or your own colours, defined in Rec.709, P3 D65, Rec.2020 or DaVinci Wide Gamut, so you can throw out of gamut colours at your pipeline on purpose.\n- Output as scene linear, encoded, or DaVinci Wide Gamut / Intermediate.",
+      "platforms": [
+        {
+          "platform": "macos",
+          "arch": "universal",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_macOS_universal.zip",
+          "sha256": "a5c32c7fd9e0a7b1b4950a26ed6f399fa713520d893773bf6fc2b82f936215ce",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "/Library/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_windows_cuda.zip",
+          "sha256": "d8156107093366ae2c15b8a0dbe3e1ee77746c9e238c8e28abf429f6abf9cc7b",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "C:\\Program Files\\Common Files\\OFX\\Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "downloadUrl": "https://github.com/Dec18studios/Color-Theory-OFX/releases/download/v1.4.0/ColorTheory_linux_cuda.zip",
+          "sha256": "5aa1abe6dcd5a7f8435faefc995ceef45c1dc1456713fcfe8908df35e8e4c417",
+          "packageType": "zip",
+          "bundleName": "ColorTheory.ofx.bundle",
+          "bundleIdentifier": "com.dec18studios.ColorTheory",
+          "installPath": "/usr/OFX/Plugins",
+          "installMode": "bundle",
+          "minManagerVersion": "0.1.0",
+          "hostProcesses": [
+            "Resolve",
+            "DaVinci Resolve",
+            "Fusion",
+            "Fusion Studio",
+            "Nuke",
+            "NukeX",
+            "NukeStudio",
+            "Hiero"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.3.0",
       "releaseDate": "2026-11-21T01:31:10Z",
